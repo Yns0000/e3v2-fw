@@ -32,7 +32,7 @@ jobs:
 
       - name: Apply configuration
         run: |
-          cp cfg/Configuration.h cfg/Configuration_adv.h fw/Marlin/
+         cp cfg/Configuration.h cfg/Configuration_adv.h cfg/Version.h fw/Marlin/
           cp cfg/platformio.ini fw/platformio.ini
 
       - name: Build
